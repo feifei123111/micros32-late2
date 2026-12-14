@@ -1,8 +1,9 @@
 import os
 
+# Polish pass: added the standing ovation to raise the absurdity.
 LINE = (
-    "Sorry I'm late; my bus driver stopped to applaud a cyclist who had "
-    "finally signalled, and the whole bus felt obliged to join in."
+    "Sorry I'm late — my bus driver stopped to applaud a cyclist who "
+    "finally signalled, and the whole bus gave a standing ovation."
 )
 
 
